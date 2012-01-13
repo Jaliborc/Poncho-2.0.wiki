@@ -15,4 +15,4 @@ Frames can then be created by calling the class object itself:
 	frame = class()
 	
 ## Next
-Interested? Then follow to [Getting Started](wiki/Getting-Started.md).
+Interested? Then follow to [Getting Started](wiki/Getting-Started).
