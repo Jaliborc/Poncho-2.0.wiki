@@ -30,7 +30,7 @@ Defines the default parent of the frames, which will be used unless explicitly s
 Defines the xmlTemplates of all frames belonging to this class, exactly as in _CreateFrame_.
 
 ### parentClass
-Defines another Poncho class which this class will hinerit from.
+Defines another Poncho class which this class will inherit from.
 
 ## Creating/Releasing Frames
 Creating frames is done by calling the class object itself:
