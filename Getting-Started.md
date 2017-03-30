@@ -60,7 +60,7 @@ Called each time the frame is requested by the user. Which means:
 ## Wrapping Up
 A final example of a simple class implementation. Any button belonging to this class will print a number when clicked, which is incremented as long as the button is _acquired_ (active).
 
-	local Counter = LibStub('Ponhco-1.0')('Button')
+	local Counter = LibStub('Poncho-1.0')('Button')
 	
 	-- Construct / Destruct events
 	function Counter:OnCreate()
