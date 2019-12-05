@@ -35,13 +35,49 @@ Resets the `frame` state. Called by `frame:Release`.
 Returns whether the frame is currently in use or in the inactive pool.
 
 #### `frame:Super(class)`
-Utility method.
+Utility _metamagic_ method for making object oriented clean code while extending inherited functionality. For example, consider this extension of the `:Reset` method:
+
+````lua
+local class = LibStub('Poncho-2.0'):NewClass()
+
+function class:Reset()
+ class:GetSuper().Reset(self) -- calls the inherited method
+ self:SetSize(200, 200) -- resets size
+end
+````
+
+This code is equivalent to:
+
+````lua
+local class = LibStub('Poncho-2.0'):NewClass()
+
+function class:Reset()
+ self:Super(class):Reset() -- calls the inherited method
+ self:SetSize(200, 200) -- resets size
+end
+````
 
 # Flexible Methods
 #### `any:GetClassName()`
-#### `any:GetSuper()`
+Returns the class name of the given `class` or `frame` object.
+
 #### `any:GetTemplate()`
+Returns the xml template of the given `class` or `frame` object.
+
 #### `any:GetFrameType()`
-#### `any:NumActive()`
-#### `any:NumInactive()`
+Returns the frame type of the given `class` or `frame` object.
+
+#### `any:GetSuper()`
+Returns the class that the given `class` or `frame` object was inherited from. For example:
+````lua
+frame:GetClass():GetSuper() == frame:GetSuper() -- always returns true
+````
+
 #### `any:NumFrames()`
+Returns the total number of constructed frames for the given `class`, or for the class that `frame` belongs to.
+
+#### `any:NumInactive()`
+Returns the number of frames in the inactive pool for the given `class`, or for the class that `frame` belongs to.
+
+#### `any:NumActive()`
+Returns the number of currently active frames for the given `class`, or for the class that `frame` belongs to.
