@@ -1,9 +1,9 @@
-Poncho provides multiple methods by default to generated classes. These methods can be defined into three categories:
+In a sense, Poncho-2.0 is implemented as a class itself, from which all others can derive from. Therefore, Poncho provides multiple methods by default to generated classes. These methods can be defined into three categories:
 * **Static**, which should only be called by class objects.
 * **Instance**, which should only be called by frame objects.
 * **Flexible**, which can be called by both.
 
-Class functionality is defined by adding new methods or overwriting/extending these existing ones.
+Classes can then be implemented by adding new methods or overwriting existing ones. In fact, some functionality is purposely divided into smaller methods, to allow for easier overwriting of default behavior.
 
 # Static Methods
 #### `class:NewClass([frameType] [,name] [,template])`
