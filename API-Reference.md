@@ -7,10 +7,10 @@ Classes can then be implemented by adding new methods or overwriting existing on
 
 # Static Methods
 #### `class:NewClass([frameType] [,name] [,template])`
-Creates a new class that inherits `class`, with the given `frameType` and xml `template`. If `name` is a string, generated frames will be given global names with increasing IDs. The class will be abstract if no `frameType` is provided.
+Creates a new class that inherits `class`, with the given `frameType` and xml `template`. If `name` is a string, constructed frames will be given global names with increasing IDs. The class will be abstract if no `frameType` is provided.
 
 #### `class:New([parent])`
-Retrieves an inactive frame or generates a new one based on this `class`.
+Retrieves an inactive frame or constructs a new one based on this `class`.
 
 #### `class:Construct()`
 Generates a new frame based on this `class`. Called by `class:New`.
@@ -19,4 +19,4 @@ Generates a new frame based on this `class`. Called by `class:New`.
 Gives any existing frame the proprieties of belonging to `class`. Called by `class:Construct`.
 
 #### `class:IsAbstract()`
-Returns whether the `class` is abstract (incapable of generating frames, only defined for inheritance).
+Returns whether the `class` is abstract (incapable of constructing frames, only defined for inheritance).
