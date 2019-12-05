@@ -20,3 +20,28 @@ Gives any existing frame the proprieties of belonging to `class`. Called by `cla
 
 #### `class:IsAbstract()`
 Returns whether the `class` is abstract (incapable of constructing frames, only defined for inheritance).
+
+# Instance Methods
+#### `frame:GetClass()`
+Returns the class object for this frame.
+
+#### `frame:Release()`
+As frames cannot be deallocated in World of Warcraft, this resets the `frame` state and assigns it to the inactive frame pool. Do not make further calls to a `frame` after releasing it.
+
+#### `frame:Reset()`
+Resets the `frame` state. Called by `frame:Release`.
+
+#### `frame:IsActive()`
+Returns whether the frame is currently in use or in the inactive pool.
+
+#### `frame:Super(class)`
+Utility method.
+
+# Flexible Methods
+#### `any:GetClassName()`
+#### `any:GetSuper()`
+#### `any:GetTemplate()`
+#### `any:GetFrameType()`
+#### `any:NumActive()`
+#### `any:NumInactive()`
+#### `any:NumFrames()`
