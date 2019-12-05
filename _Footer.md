@@ -1,1 +1,1 @@
-This is the _Poncho-1.0_ wiki. [Wiki Home](https://github.com/Jaliborc/Poncho-1.0/wiki)
+This is the _Poncho-2.0_ wiki. [Wiki Home](https://github.com/Jaliborc/Poncho-2.0/wiki)
