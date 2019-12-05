@@ -1,1 +1,1 @@
-Documentation to be written
+Documentation to be written. Check API reference for now.
