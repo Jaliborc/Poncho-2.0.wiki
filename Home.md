@@ -1,5 +1,7 @@
-Welcome to the Poncho Wiki. In this page follows a quick guide on how to build frame classes using Poncho and advised implementation procedure. For a complete listing of class and frame methods, see [API Reference](API-Reference).   
-For a standalone example of Poncho in action, see the library [Sushi-3.1](https://github.com/jaliborc/sushi-3.1).
+Welcome to the Poncho wiki. In this page follows a quick guide on how to build frame classes using Poncho and advised implementation procedure.
+
+* For a complete listing of class and frame methods, see [API Reference](API-Reference).   
+* For a standalone example of Poncho in action, see the library [Sushi-3.1](https://github.com/jaliborc/sushi-3.1).
 
 ## Class and Frame Objects
 Frames bound to a Poncho class inherit all key-value pairs from their class, unless overwritten at a frame level:
