@@ -5,7 +5,7 @@ In a sense, Poncho-2.0 is implemented as a class itself, from which all others c
 
 Classes can then be implemented by adding new methods or overwriting existing ones. In fact, some functionality is purposely divided into smaller methods, to allow for easier overwriting of default behavior.
 
-# Static Methods
+## Static Methods
 #### `class:NewClass([frameType] [,name] [,template])`
 Creates a new class that inherits `class`, with the given `frameType` and xml `template`. If `name` is a string, constructed frames will be given global names with increasing IDs. The class will be abstract if no `frameType` is provided.
 
@@ -21,7 +21,7 @@ Gives any existing frame the proprieties of belonging to `class`. Called by `cla
 #### `class:IsAbstract()`
 Returns whether the `class` is abstract (incapable of constructing frames, only defined for inheritance).
 
-# Instance Methods
+## Instance Methods
 #### `frame:GetClass()`
 Returns the class object for this frame.
 
@@ -57,7 +57,7 @@ function class:Reset()
 end
 ````
 
-# Flexible Methods
+## Flexible Methods
 #### `any:GetClassName()`
 Returns the class name of the given `class` or `frame` object.
 
